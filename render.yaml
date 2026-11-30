@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: libros-api-frontend
+    runtime: static
+    rootDir: frontend
+    staticPublishPath: .
+    buildCommand: ""
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
